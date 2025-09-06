@@ -9,5 +9,6 @@ public class NoteTakeMasterBackendApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(NoteTakeMasterBackendApplication.class, args);
 	}
+	// example
 
 }
